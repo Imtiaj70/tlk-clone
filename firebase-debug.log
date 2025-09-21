@@ -1,0 +1,72 @@
+[debug] [2025-09-21T06:15:11.062Z] ----------------------------------------------------------------------
+[debug] [2025-09-21T06:15:11.070Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\Lenovo\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js init hosting
+[debug] [2025-09-21T06:15:11.070Z] CLI Version:   14.17.0
+[debug] [2025-09-21T06:15:11.070Z] Platform:      win32
+[debug] [2025-09-21T06:15:11.071Z] Node Version:  v22.17.0
+[debug] [2025-09-21T06:15:11.071Z] Time:          Sun Sep 21 2025 12:15:11 GMT+0600 (Bangladesh Standard Time)
+[debug] [2025-09-21T06:15:11.071Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2025-09-21T06:15:11.079Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-09-21T06:15:11.080Z] > authorizing via signed-in user (imtiajuddinsohag99@gmail.com)
+[info] 
+     ######## #### ########  ######## ########     ###     ######  ########
+     ##        ##  ##     ## ##       ##     ##  ##   ##  ##       ##
+     ######    ##  ########  ######   ########  #########  ######  ######
+     ##        ##  ##    ##  ##       ##     ## ##     ##       ## ##
+     ##       #### ##     ## ######## ########  ##     ##  ######  ########
+
+You're about to initialize a Firebase project in this directory:
+
+  C:\web development\my first web site
+
+Before we get started, keep in mind:
+
+  * You are currently outside your home directory
+
+[info] 
+=== Project Setup
+[info] 
+[info] First, let's associate this project directory with a Firebase project.
+[info] You can create multiple project aliases by running firebase use --add, 
+[info] but for now we'll just set up a default project.
+[info] 
+[debug] [2025-09-21T06:16:51.182Z] Checked if tokens are valid: true, expires at: 1758437787944
+[debug] [2025-09-21T06:16:51.195Z] Checked if tokens are valid: true, expires at: 1758437787944
+[debug] [2025-09-21T06:16:51.203Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects pageSize=100
+[debug] [2025-09-21T06:16:52.355Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects 200
+[debug] [2025-09-21T06:16:52.355Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects [omitted]
+[info] i  Using project free4talk-clone-26bfa (free4talk-clone) 
+[info] 
+=== Hosting Setup
+[debug] [2025-09-21T06:16:59.972Z] Checked if tokens are valid: true, expires at: 1758437787944
+[debug] [2025-09-21T06:16:59.973Z] Checked if tokens are valid: true, expires at: 1758437787944
+[debug] [2025-09-21T06:16:59.974Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/free4talk-clone-26bfa [none]
+[debug] [2025-09-21T06:17:00.751Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/free4talk-clone-26bfa 200
+[debug] [2025-09-21T06:17:00.752Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/free4talk-clone-26bfa {"projectId":"free4talk-clone-26bfa","projectNumber":"508572073280","displayName":"free4talk-clone","name":"projects/free4talk-clone-26bfa","resources":{"hostingSite":"free4talk-clone-26bfa","realtimeDatabaseInstance":"free4talk-clone-26bfa-default-rtdb"},"state":"ACTIVE","etag":"1_c0077c6c-4bf3-4e78-b0a2-b4fc1f30cf81"}
+[info] 
+[info] Your public directory is the folder (relative to your project directory) that
+[info] will contain Hosting assets to be uploaded with firebase deploy. If you
+[info] have a build process for your assets, use your build's output directory.
+[info] 
+[debug] [2025-09-21T06:18:14.971Z] >>> [apiv2][query] GET https://www.gstatic.com/firebasejs/releases.json [none]
+[debug] [2025-09-21T06:18:15.173Z] <<< [apiv2][status] GET https://www.gstatic.com/firebasejs/releases.json 200
+[debug] [2025-09-21T06:18:15.173Z] <<< [apiv2][body] GET https://www.gstatic.com/firebasejs/releases.json {"current":{"version":"12.3.0","browserURL":"https://www.gstatic.com/firebasejs/12.3.0/firebase.js","packageURL":"https://www.gstatic.com/firebasejs/12.3.0/firebase.tgz"},"live":{"version":"12.3","browserURL":"https://www.gstatic.com/firebasejs/live/12.3/firebase.js","packageURL":"https://www.gstatic.com/firebasejs/live/12.3/firebase.tgz"},"components":{"ai":"https://www.gstatic.com/firebasejs/12.3.0/firebase-ai.js","analytics":"https://www.gstatic.com/firebasejs/12.3.0/firebase-analytics.js","app":"https://www.gstatic.com/firebasejs/12.3.0/firebase-app.js","app-check":"https://www.gstatic.com/firebasejs/12.3.0/firebase-app-check.js","auth":"https://www.gstatic.com/firebasejs/12.3.0/firebase-auth.js","auth/cordova":"https://www.gstatic.com/firebasejs/12.3.0/firebase-auth/cordova.js","auth/web-extension":"https://www.gstatic.com/firebasejs/12.3.0/firebase-auth/web-extension.js","functions":"https://www.gstatic.com/firebasejs/12.3.0/firebase-functions.js","firestore":"https://www.gstatic.com/firebasejs/12.3.0/firebase-firestore.js","firestore/lite":"https://www.gstatic.com/firebasejs/12.3.0/firebase-firestore/lite.js","installations":"https://www.gstatic.com/firebasejs/12.3.0/firebase-installations.js","storage":"https://www.gstatic.com/firebasejs/12.3.0/firebase-storage.js","performance":"https://www.gstatic.com/firebasejs/12.3.0/firebase-performance.js","remote-config":"https://www.gstatic.com/firebasejs/12.3.0/firebase-remote-config.js","messaging":"https://www.gstatic.com/firebasejs/12.3.0/firebase-messaging.js","messaging/sw":"https://www.gstatic.com/firebasejs/12.3.0/firebase-messaging/sw.js","database":"https://www.gstatic.com/firebasejs/12.3.0/firebase-database.js","data-connect":"https://www.gstatic.com/firebasejs/12.3.0/firebase-data-connect.js","firestore.memory":"https://www.gstatic.com/firebasejs/12.3.0/firebase-firestore.memory.js"}}
+[info] +  Wrote public/index.html 
+[info] 
+[info] i  Didn't detect a .git folder. Assuming C:\web development\my first web site is the project root. 
+[info] i  Authorizing with GitHub to upload your service account to a GitHub repository's secrets store. 
+[info] 
+[info] Visit this URL on this device to log in:
+[info] https://github.com/login/oauth/authorize?client_id=89cf50f02ac6aaed3484&state=392927655&redirect_uri=http%3A%2F%2Flocalhost%3A9005&scope=read%3Auser%20repo%20public_repo
+[info] 
+[info] Waiting for authentication...
+[debug] [2025-09-21T06:18:42.103Z] >>> [apiv2][query] POST https://github.com/login/oauth/access_token [none]
+[debug] [2025-09-21T06:18:42.104Z] >>> [apiv2][body] POST https://github.com/login/oauth/access_token [stream]
+[debug] [2025-09-21T06:18:43.030Z] <<< [apiv2][status] POST https://github.com/login/oauth/access_token 200
+[debug] [2025-09-21T06:18:43.030Z] <<< [apiv2][body] POST https://github.com/login/oauth/access_token {"access_token":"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","token_type":"bearer","scope":"read:user,repo"}
+[debug] [2025-09-21T06:18:43.040Z] >>> [apiv2][query] GET https://api.github.com/user [none]
+[debug] [2025-09-21T06:18:43.660Z] <<< [apiv2][status] GET https://api.github.com/user 200
+[debug] [2025-09-21T06:18:43.660Z] <<< [apiv2][body] GET https://api.github.com/user {"login":"Imtiaj70","id":204074772,"node_id":"U_kgDODCnvFA","avatar_url":"https://avatars.githubusercontent.com/u/204074772?v=4","gravatar_id":"","url":"https://api.github.com/users/Imtiaj70","html_url":"https://github.com/Imtiaj70","followers_url":"https://api.github.com/users/Imtiaj70/followers","following_url":"https://api.github.com/users/Imtiaj70/following{/other_user}","gists_url":"https://api.github.com/users/Imtiaj70/gists{/gist_id}","starred_url":"https://api.github.com/users/Imtiaj70/starred{/owner}{/repo}","subscriptions_url":"https://api.github.com/users/Imtiaj70/subscriptions","organizations_url":"https://api.github.com/users/Imtiaj70/orgs","repos_url":"https://api.github.com/users/Imtiaj70/repos","events_url":"https://api.github.com/users/Imtiaj70/events{/privacy}","received_events_url":"https://api.github.com/users/Imtiaj70/received_events","type":"User","user_view_type":"private","site_admin":false,"name":"Imtiaj Uddin ","company":null,"blog":"","location":"Ukiya, Cox's Bazar ","email":"imtiajuddinsohag99@gmail.com","hireable":null,"bio":"I'm a student of BSPI ","twitter_username":null,"notification_email":"imtiajuddinsohag99@gmail.com","public_repos":22,"public_gists":0,"followers":49,"following":62,"created_at":"2025-03-19T18:41:17Z","updated_at":"2025-09-21T06:18:29Z","private_gists":0,"total_private_repos":0,"owned_private_repos":0,"disk_usage":53914,"collaborators":0,"two_factor_authentication":false,"plan":{"name":"free","space":976562499,"collaborators":0,"private_repos":10000}}
+[info] 
+[info] +  Success! Logged into GitHub as Imtiaj70 
+[info] 
